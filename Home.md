@@ -1,4 +1,4 @@
-## Export data from a visual using an API
+## Export data from a visual using the API
 Power BI allows you to export data from your visuals in CSV format.
 Exporting data in CSV lets you visualize your graphic's information in Excel, or share it easily with others.
 You can [export data with Power BI Service](), or through the Export Data API.
@@ -7,13 +7,13 @@ You can [export data with Power BI Service](), or through the Export Data API.
 Use the `exportData` method on a [VisualDescriptor](https://learn.microsoft.com/en-us/javascript/api/powerbi/powerbi-client/visualdescriptor.visualdescriptor) object to get visual data in CSV format.
 
 This method uses the following parameters:
-- `exportDataType` (Optional): Defines the export type to do: "summarized" or "underlying".
+- [`exportDataType`](https://learn.microsoft.com/en-us/javascript/api/powerbi/powerbi-models/exportdatatype) (Optional): Defines the export type to do: "summarized" or "underlying".
    * `Summarized`: Select this option if you want to export the data summary (without underlying details).
    * `Underlying`: Select this option if you want to export the data and the underlying details.
-- `rows`: Number of rows to return, if available.
+- [`rows`](): Number of rows to return, if available.
 
-#### Example
-To export the first 100 rows of summarized data:
+### Example
+To export from a visual the first 100 rows of summarized data:
 
 ```js
 // Export visual data
