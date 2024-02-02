@@ -1,6 +1,6 @@
 ## Export data from a visual using the API
-Power BI allows you to export data from your visuals in CSV format.
-Exporting data in CSV lets you visualize your graphic's information in Excel, or share it easily with others.
+Power BI allows you to export data from a visual in CSV format.
+Exporting data in CSV lets you visualize graphic information in Excel, or share it easily with others.
 You can [export data with Power BI Service](), or through the Export Data API.
 
 ### Export Data API
@@ -35,7 +35,7 @@ visual.exportData(models.ExportDataType.Summarized, 100)
    * The _Show items with no data_ option is enabled for the visualization.
 - If the visualization is filtered, the exported data will also be filtered.
 - If using `DirectQuery` you can export up to 16 MB. Exports that exceed that limit may decrease the number of rows exported. Multiple columns, data that is difficult to compress, and other factors, increase file sizes.
-- Power BI only supports exports on visuals that use basic aggregates. Export is not available on visuals using _Model_ or _Report Measures_.
+- Power BI only supports exports on visuals that use basic aggregates. Export is not available on visuals that use _Model_ or _Report Measures_.
 - _Custom_ and _R visuals_ are not supported.
-- _Export data_ feature can be disabled only by Power BI admins.
+- Power BI admins can disable the _Export data_ feature.
 - Concurrent `exportData` requests from the same session are not supported.
